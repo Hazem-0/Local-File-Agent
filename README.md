@@ -8,6 +8,10 @@ LocalFileAgent v2 is a fully autonomous, offline-first Windows desktop applicati
 
 ## Interface Preview
 
+### Grounded AI Agent Reasoning & Hybrid Search
+![LocalFileAgent Grounded AI Search & Results](docs/screenshot-agent-search.png)
+
+### Archive & Keyword Filter Workspace
 ![LocalFileAgent Desktop Interface](docs/screenshot.png)
 
 ---
