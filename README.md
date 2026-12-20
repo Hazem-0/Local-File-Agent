@@ -6,6 +6,12 @@ LocalFileAgent v2 is a fully autonomous, offline-first Windows desktop applicati
 
 ---
 
+## Interface Preview
+
+![LocalFileAgent Desktop Interface](docs/screenshot.png)
+
+---
+
 ## Technical Specifications & Status
 
 | Category | Specification |
